@@ -1,0 +1,82 @@
+nav {
+    background-color: rgb(183, 83, 29);
+    width: 100%;
+    /*ANCHO*/
+    height: 40px;
+    /*ALTO*/
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 5px;
+
+
+}
+
+
+.ind a {
+    color: rgb(225, 218, 217);
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.producto1 {
+    border: 5px solid #695105;
+    width: 200px;
+    height: 350px;
+    border-radius: 20px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+.producto1 img {
+
+    width: 100px;
+    height: 100px;
+    border-radius: 30px;
+
+}
+
+.producto1 p {
+    text-align: left;
+    margin-left: 10px;
+    color: rgb(114, 11, 11);
+}
+
+.PRODUCTOS {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+button {
+    background-color: darkred;
+    color: beige;
+    border-radius: 30px;
+    font-size: x-large;
+}
+
+.carousel-inner {
+
+    width: 400px;
+    height: 400px;
+
+    margin-left: 10%;
+    margin-top: 20px;
+
+
+
+}
+
+.carousel-inner img {
+
+    width: 60%;
+    height: 40%;
+
+
+}
+p{
+    font-size: xx-small;
+    font-style: oblique;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
